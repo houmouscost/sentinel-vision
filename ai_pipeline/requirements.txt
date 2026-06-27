@@ -1,0 +1,8 @@
+ultralytics>=8.2.0
+opencv-python>=4.9.0
+onnxruntime>=1.17.0
+onnxruntime-gpu>=1.17.0; platform_system != "Darwin"
+numpy>=1.26.0
+scikit-learn>=1.4.0
+shapely>=2.0.0
+torch>=2.2.0

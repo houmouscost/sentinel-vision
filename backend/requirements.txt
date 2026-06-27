@@ -1,0 +1,61 @@
+# SentinelVision backend dependencies
+# Python 3.12
+
+# --- Web framework ---
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+gunicorn==23.0.0
+websockets==14.1
+python-multipart==0.0.20
+
+# --- Settings / env ---
+pydantic==2.10.4
+pydantic-settings==2.7.1
+pydantic[email]==2.10.4
+python-dotenv==1.0.1
+
+# --- Database (SQLAlchemy 2.0 async + PostgreSQL) ---
+SQLAlchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.14.0
+psycopg2-binary==2.9.10  # for Alembic sync migrations
+
+# --- Redis ---
+redis==5.2.1
+
+# --- Celery ---
+celery==5.4.0
+flower==2.0.1
+
+# --- Security ---
+PyJWT==2.10.1
+bcrypt==4.2.1
+passlib[bcrypt]==1.7.4
+cryptography==44.0.0
+
+# --- Object storage ---
+boto3==1.35.91
+aiobotocore==2.15.2
+
+# --- Computer vision / AI ---
+opencv-python-headless==4.10.0.84
+numpy==2.2.1
+Pillow==11.0.0
+ultralytics==8.3.55
+torch==2.5.1
+torchvision==0.20.1
+onnxruntime-gpu==1.20.1; sys_platform == "linux"
+onnx==1.17.0
+
+# --- Utilities ---
+loguru==0.7.3
+orjson==3.10.12
+httpx==0.28.1
+tenacity==9.0.0
+python-dateutil==2.9.0.post0
+
+# --- Testing ---
+pytest==8.3.4
+pytest-asyncio==0.25.0
+pytest-cov==6.0.0
+httpx==0.28.1

@@ -1,0 +1,73 @@
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# ─── Node/Frontend ───────────────────────────────────────────────────────────
+node_modules/
+frontend/dist/
+frontend/build/
+.vite/
+*.tsbuildinfo
+
+# ─── Environment ─────────────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+
+# ─── IDE ─────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ─── Docker ──────────────────────────────────────────────────────────────────
+docker-compose.override.yml
+
+# ─── Data & Storage ──────────────────────────────────────────────────────────
+/data/
+storage/
+*.mp4
+*.avi
+*.mov
+*.mkv
+!frontend/public/favicon.svg
+
+# ─── Models (large files) ────────────────────────────────────────────────────
+/models/*.pt
+/models/*.onnx
+/models/*.pth
+/models/*.engine
+!/models/.gitkeep
+
+# ─── Logs ────────────────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ─── Database ────────────────────────────────────────────────────────────────
+*.db
+*.sqlite3
+pgdata/
+
+# ─── Alembic ─────────────────────────────────────────────────────────────────
+alembic/versions/__pycache__/
+
+# ─── Misc ────────────────────────────────────────────────────────────────────
+.cache/
+.temp/
+tmp/

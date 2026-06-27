@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-surface-base text-slate-200 font-sans;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-semibold tracking-tight text-white;
+  }
+}
+
+@layer components {
+  /* Reusable surface card */
+  .surface-card {
+    @apply bg-surface-raised border border-white/[0.06] rounded-xl;
+  }
+
+  /* Input primitives */
+  .input-field {
+    @apply w-full rounded-lg bg-surface-base border border-white/10 px-3 py-2 text-sm text-slate-100
+           placeholder:text-slate-500 outline-none transition
+           focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20;
+  }
+
+  .btn-focus {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/60;
+  }
+}
+
+@layer utilities {
+  /* Custom thin scrollbars — fit for a surveillance console */
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(148, 163, 184, 0.3) transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    @apply rounded-full;
+    background-color: rgba(148, 163, 184, 0.25);
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(148, 163, 184, 0.45);
+  }
+
+  /* Animated recording dot helper */
+  .rec-dot {
+    @apply inline-block h-2.5 w-2.5 rounded-full bg-status-offline animate-pulse-rec;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
